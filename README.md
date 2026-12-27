@@ -7,8 +7,8 @@ A [Termux](https://termux.dev) add-on app to run programs at boot.
 This is the [Termux Launcher](https://github.com/PickleHik3/termux-launcher) fork of
 [termux/termux-boot](https://github.com/termux/termux-boot). It exists because a plugin only gets
 permission to run your scripts when it is signed with the same key as the terminal app beside it
-and joins that app's shared user, and the launcher ships under three package names. The releases
-here are built against those three, from the same shared debug key the launcher builds use.
+and joins that app's shared user, and the launcher ships under four package names. The releases
+here are built against those four, from the same shared debug key the launcher builds use.
 
 ## Editions
 
@@ -18,6 +18,7 @@ an app that starts, shows this page, and then silently runs nothing at boot.
 | Launcher edition | Branch | This app | Release tag |
 | --- | --- | --- | --- |
 | Termux (`com.termux`) | `master` | `com.termux.boot` | `v0.8.1` |
+| Trmx (`io.trmx.tl`) | `trmx-edition` | `io.trmx.tl.boot` | `trmx-v0.8.2` |
 | Nix (`com.termux.launcher.nix`) | `nix-pkg` | `com.termux.launcher.nix.boot` | `nix-v0.8.1` |
 | VAJ (`io.vaj.tl`) | `io-vaj-package` | `io.vaj.tl.boot` | `v0.8.1-vaj` |
 

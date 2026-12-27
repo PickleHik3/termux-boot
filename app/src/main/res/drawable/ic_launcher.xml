@@ -21,7 +21,7 @@
 
         <!-- ring, open at the top -->
         <path
-            android:pathData="M70.49,29.02 A33,33 0 1 1 35.51,29.02"
+            android:pathData="M60.84,38.26 A28,28 0 1 1 31.16,38.26"
             android:strokeColor="#0CD5B9"
             android:strokeWidth="7.5"
             android:strokeLineCap="round"
@@ -29,7 +29,15 @@
 
         <!-- bar -->
         <path
-            android:pathData="M53,16 L53,50"
+            android:pathData="M46,27.2 L46,56"
+            android:strokeColor="#0CD5B9"
+            android:strokeWidth="7.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- the Trmx edition's x, as on its launcher's icon -->
+        <path
+            android:pathData="M75.5,16.5 L92.5,33.5 M92.5,16.5 L75.5,33.5"
             android:strokeColor="#0CD5B9"
             android:strokeWidth="7.5"
             android:strokeLineCap="round"

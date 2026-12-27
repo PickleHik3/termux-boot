@@ -5,11 +5,13 @@ on:
     branches:
       - master
       - nix-pkg
+      - trmx-edition
       - io-vaj-package
   pull_request:
     branches:
       - master
       - nix-pkg
+      - trmx-edition
       - io-vaj-package
   schedule:
     - cron: "15 0 1 */2 *"
