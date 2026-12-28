@@ -9,8 +9,7 @@
     <!-- Adaptive foreground: Termux:Boot companion mark — a power glyph in the launcher's
          gradient stroke language, the same family as the Termux:API braces mark. Keep the mark
          inside the ~66dp safe zone so no mask (circle/squircle/rounded) clips the ring. The art
-         is authored full-bleed in a 108 viewport, so scale it down about center. Keep in sync
-         with non-adaptive ic_launcher.xml. -->
+         is authored full-bleed in a 108 viewport, so scale it down about center. -->
     <group
         android:name="mark"
         android:pivotX="54"
@@ -20,7 +19,7 @@
 
         <!-- ring, open at the top -->
         <path
-            android:pathData="M70.49,29.02 A33,33 0 1 1 35.51,29.02"
+            android:pathData="M60.84,38.26 A28,28 0 1 1 31.16,38.26"
             android:strokeWidth="7.5"
             android:strokeLineCap="round"
             android:strokeLineJoin="round">
@@ -37,7 +36,24 @@
 
         <!-- bar -->
         <path
-            android:pathData="M53,16 L53,50"
+            android:pathData="M46,27.2 L46,56"
+            android:strokeWidth="7.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="20" android:startY="18"
+                    android:endX="88" android:endY="88">
+                    <item android:offset="0" android:color="#13C8F5" />
+                    <item android:offset="1" android:color="#05E27C" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- the x, as on the launcher's icon -->
+        <path
+            android:pathData="M75.5,16.5 L92.5,33.5 M92.5,16.5 L75.5,33.5"
             android:strokeWidth="7.5"
             android:strokeLineCap="round"
             android:strokeLineJoin="round">
