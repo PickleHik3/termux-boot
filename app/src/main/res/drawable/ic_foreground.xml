@@ -9,8 +9,7 @@
     <!-- Adaptive foreground: Termux:Boot companion mark — a power glyph in the launcher's
          gradient stroke language, the same family as the Termux:API braces mark. Keep the mark
          inside the ~66dp safe zone so no mask (circle/squircle/rounded) clips the ring. The art
-         is authored full-bleed in a 108 viewport, so scale it down about center. Keep in sync
-         with non-adaptive ic_launcher.xml. -->
+         is authored full-bleed in a 108 viewport, so scale it down about center. -->
     <group
         android:name="mark"
         android:pivotX="54"
@@ -52,7 +51,7 @@
             </aapt:attr>
         </path>
 
-        <!-- the Trmx edition's x, as on its launcher's icon -->
+        <!-- the x, as on the launcher's icon -->
         <path
             android:pathData="M75.5,16.5 L92.5,33.5 M92.5,16.5 L75.5,33.5"
             android:strokeWidth="7.5"
